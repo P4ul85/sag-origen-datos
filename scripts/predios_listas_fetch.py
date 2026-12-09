@@ -27,7 +27,10 @@ CODE_RE = re.compile(r'^\d{5,8}$')
 MERCADOS = [('china','China'),('corea','Corea'),('japón','Japón'),('japon','Japón'),('méxico','México'),('mexico','México'),
  ('ee.uu','EE.UU.'),('estados unidos','EE.UU.'),('usa','EE.UU.'),('brasil','Brasil'),('perú','Perú'),('peru','Perú'),
  ('vietnam','Vietnam'),('indonesia','Indonesia'),('taiw','Taiwán'),('india','India'),('tailandia','Tailandia'),
- ('argentina','Argentina'),('colombia','Colombia'),('canad','Canadá'),('rusia','Rusia'),('filipinas','Filipinas')]
+ ('argentina','Argentina'),('colombia','Colombia'),('canad','Canadá'),('rusia','Rusia'),('filipinas','Filipinas'),
+ ('costa rica','Costa Rica'),('nueva zeland','Nueva Zelandia'),('zelandia','Nueva Zelandia'),('zelanda','Nueva Zelandia'),
+ ('panam','Panamá'),('irán','Irán'),(' iran','Irán'),('ecuador','Ecuador'),('uruguay','Uruguay'),('hong kong','Hong Kong'),
+ ('emiratos','Emiratos Árabes'),('arabia','Arabia Saudita'),('israel','Israel'),('reino unido','Reino Unido'),('egipto','Egipto')]
 ESPECIES = [('arándano','Arándano'),('arandano','Arándano'),('cerez','Cereza'),('uva','Uva de mesa'),('vid','Uva de mesa'),
  ('carozo','Carozos'),('ciruel','Ciruela'),('nectarin','Nectarina'),('durazno','Durazno'),('damasco','Damasco'),
  ('manzana','Manzana'),('pera','Pera'),('kiwi','Kiwi'),('palta','Palta'),('cítrico','Cítricos'),('citrico','Cítricos'),
